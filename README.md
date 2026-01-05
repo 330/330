@@ -5,7 +5,7 @@
 const kedi = {
     name: "K",
     age: 19,
-    from: "Turkey",
+    from: "????????*",
     Discord: "@kvdi",
     technologies: {
         backend: ["NodeJS", "express"],
