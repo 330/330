@@ -2,11 +2,10 @@
 
 
 ```js
-const kedi = {
+const K = {
     name: "K",
-    age: 19,
-    from: "????????*",
-    Discord: "@kvdi",
+    age: 20,
+    from: "Turkey"
     technologies: {
         backend: ["NodeJS", "express"],
         database: ["Mysql", "MongoDB"],
@@ -14,4 +13,3 @@ const kedi = {
     languages: ["Nothing developer lmao."]
 };
 ```
- <img src="https://count.getloli.com/get/@:330?theme=rule34" alt=":330" />
