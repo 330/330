@@ -6,10 +6,6 @@ const K = {
     name: "K",
     age: 20,
     from: "Turkey"
-    technologies: {
-        backend: ["NodeJS", "express"],
-        database: ["Mysql", "MongoDB"],
-    },
     languages: ["Nothing developer lmao."]
 };
 ```
